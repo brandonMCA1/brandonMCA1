@@ -17,3 +17,45 @@ Aspiring AI practitioner combining foundational training in machine learning, ge
 ### Data Analysis
 - **Data Summary: Bandai Namco: Tales of Series**  
   **The Problem:** Stakeholders evaluating a 30-year JRPG franchise need a clear synthesis of cumulative shipments, international demand, and top-performing titles without conflating shipment counts with revenue or profit. **The Solution:** Consolidated Bandai Namco Fact Book 2026 data, a 2019 franchise announcement, and 2021 VGChartz historical sales rankings into an executive summary, KPI snapshot, visual comparison of *Symphonia*, *Vesperia*, and *Destiny*, and prioritized growth recommendations (`Data_Summary.pdf`). **The Results:** Documented 32.13M worldwide shipments through March 2026 and ~70% international sales share (reported in 2019 for sales since 2015), producing a five-step roadmap focused on remasters, localization, new releases, PC/digital distribution, and regional tracking[cite: 1, 2].
+
+###### Skills Summary
+  
+###  AI & Productivity
+  
+● Generative AI 
+● Prompt Engineering  
+● AI-Assisted Productivity 
+● Task Automation 
+● Machine Learning 
+Fundamentals 
+● AI Ethics & Bias Awareness 
+● AI Content Creation
+● Data Cleaning
+● Model Evaluation
+● Data Analysis
+
+### Technical Skills 
+
+● C Programming & Python 
+Fundamentals 
+● Algorithms & Data Structures 
+● Computational Problem
+Solving 
+● Data Management & 
+Documentation 
+● Microsoft Office & Google 
+Workspace 
+● Technical Troubleshooting
+
+### Professional Skills 
+
+● Written & Verbal 
+Communication 
+● Cross-Functional Teamwork 
+● Critical Thinking & Problem
+Solving 
+● Workflow Coordination 
+● Time Management & 
+Organization 
+● Customer Service & 
+Adaptability 
