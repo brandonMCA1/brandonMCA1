@@ -1,6 +1,6 @@
 # Hi, I'm Brandon Johnson
 
-Aspiring AI practitioner combining foundational training in machine learning, generative AI, and prompt engineering with experience in project coordination, documentation, and Python/C programming. Focused on turning practical workflows, visual datasets, and structured communication into reliable tools.
+Aspiring AI practitioner combining foundational training in machine learning, generative AI, and prompt engineering with experience in project coordination, documentation, and Python/C programming. Focused on turning practical workflows, visual datasets, and structured communication into reliable tools. Developing AI powered software to solve common problems for individuals, entrepreneurs, and corperations.
 
 ## Projects by Category
 
